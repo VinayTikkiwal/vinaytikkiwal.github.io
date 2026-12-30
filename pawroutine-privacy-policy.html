@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — PawRoutine: Pet Care Tracker</title>
+  <meta name="description" content="Privacy Policy for PawRoutine: Pet Care Tracker (com.funbucket.pawroutine) — offline-first pet care tracker, vet log, and routine reminder app." />
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #fffaf5;
+      --card: #ffffff;
+      --text: #2a211b;
+      --muted: #6c5d53;
+      --border: #eadfd5;
+      --accent: #d96b43;
+      --accent-soft: #fcece5;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #181310;
+        --card: #221b17;
+        --text: #f5ede6;
+        --muted: #b7a89d;
+        --border: #3a2f29;
+        --accent: #ef8b66;
+        --accent-soft: #35241e;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+      padding: 24px 16px 56px;
+    }
+    main {
+      max-width: 780px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 36px 28px;
+      box-shadow: 0 8px 30px rgba(0, 0, 0, 0.04);
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 20px;
+      margin-bottom: 28px;
+    }
+    .badge {
+      display: inline-block;
+      background: var(--accent-soft);
+      color: var(--accent);
+      font-weight: 600;
+      font-size: 13px;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: 1.9rem;
+      line-height: 1.25;
+    }
+    .meta {
+      margin: 0;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+    h2 {
+      margin-top: 30px;
+      margin-bottom: 10px;
+      font-size: 1.22rem;
+      color: var(--text);
+    }
+    p, li { color: var(--text); }
+    ul { padding-left: 20px; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); }
+    .callout {
+      background: var(--accent-soft);
+      border-left: 4px solid var(--accent);
+      border-radius: 10px;
+      padding: 14px 16px;
+      margin: 20px 0;
+      font-size: 0.95rem;
+    }
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 14px 0;
+      font-size: 0.94rem;
+    }
+    th, td {
+      text-align: left;
+      border: 1px solid var(--border);
+      padding: 10px 12px;
+      vertical-align: top;
+    }
+    th {
+      background: var(--accent-soft);
+      font-weight: 600;
+    }
+    footer {
+      margin-top: 36px;
+      padding-top: 18px;
+      border-top: 1px solid var(--border);
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    @media (max-width: 600px) {
+      main { padding: 24px 18px; border-radius: 14px; }
+      h1 { font-size: 1.55rem; }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="badge">PawRoutine · Offline-First Privacy</div>
+      <h1>Privacy Policy</h1>
+      <p class="meta">
+        <strong>App:</strong> PawRoutine: Pet Care Tracker (<code>com.funbucket.pawroutine</code>)<br />
+        <strong>Developer:</strong> FunBucket<br />
+        <strong>Effective Date:</strong> December 30, 2026
+      </p>
+    </header>
+
+    <div class="callout">
+      <strong>Summary:</strong> PawRoutine works 100% offline with <strong>no account or login required</strong>.
+      All pet profiles, feeding logs, routines, weight records, vet appointments, and uploaded medical documents
+      are stored locally on your device — we do not operate servers that collect or store your pet data.
+    </div>
+
+    <h2>1. Information Stored Locally on Your Device</h2>
+    <p>When you use PawRoutine, the data you create is saved solely inside private app storage on your Android device using a local database (Room) and preferences (DataStore). This may include:</p>
+    <ul>
+      <li>Pet profiles (name, species, breed, birthday, microchip ID, allergies, vet contact details, and optional photo selected through Android's system Photo Picker)</li>
+      <li>Daily care logs (meals, water, walks, potty breaks, treats, medications, grooming, and notes)</li>
+      <li>Care Vault entries (vet appointments, medical reports/prescriptions photos or PDFs, weight logs, vaccine records, medication refills, and expenses)</li>
+      <li>App preferences (theme, sound toggle, units, reminder settings, and Pro entitlement status cache)</li>
+    </ul>
+    <p>We do <strong>not</strong> receive, view, sell, or upload any of this data. When you choose to export a PDF Care Card, Vet Visit Summary PDF, spreadsheet, or <code>.pawbackup</code> file, sharing happens only through Android's system share sheet or Storage Access Framework under your control.</p>
+
+    <h2>2. Permissions Used by PawRoutine</h2>
+    <p>PawRoutine requests only the minimal permissions needed to operate:</p>
+    <table>
+      <thead>
+        <tr>
+          <th>Permission</th>
+          <th>Purpose</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><code>INTERNET</code> &amp; <code>ACCESS_NETWORK_STATE</code></td>
+          <td>Used for optional Google AdMob ads (non-Pro users), privacy consent prompts (UMP), and Google Play Billing verification.</td>
+        </tr>
+        <tr>
+          <td><code>POST_NOTIFICATIONS</code></td>
+          <td>Sends local reminders for meals, walks, medications, grooming, post-meal potty nudges, and vet appointments (optional).</td>
+        </tr>
+        <tr>
+          <td><code>RECEIVE_BOOT_COMPLETED</code></td>
+          <td>Automatically reschedules your local reminders after your phone restarts.</td>
+        </tr>
+        <tr>
+          <td><code>VIBRATE</code></td>
+          <td>Provides optional tactile feedback for reminders and quick-log interactions.</td>
+        </tr>
+      </tbody>
+    </table>
+    <p>PawRoutine does <strong>not</strong> request location, GPS, contacts, SMS, call logs, Health Connect, microphone, camera capture, or broad external storage permissions.</p>
+
+    <h2>3. Third-Party Services</h2>
+    <p>While your pet-care notebook stays strictly offline on your device, the following Google services may process limited technical data when online:</p>
+    <ul>
+      <li>
+        <strong>Google AdMob (Non-Pro Users Only):</strong> To support the ad-supported version of PawRoutine, Google AdMob may collect device identifiers (such as the Android Advertising ID), IP address (for general location and fraud prevention), app interaction data, and crash/diagnostic data to serve, measure, and prevent fraud on ads. Ads are configured with a maximum content rating of <strong>PG</strong>. Upgrading to <strong>PawRoutine Pro</strong> disables all ads.
+        Learn more in <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google's Privacy Policy</a> and <a href="https://support.google.com/admob/answer/6128543" target="_blank" rel="noopener noreferrer">How Google uses information from apps</a>.
+      </li>
+      <li>
+        <strong>Google User Messaging Platform (UMP):</strong> Where required by law (such as the EEA, UK, or certain US states), PawRoutine displays Google's consent dialog so you can choose whether to allow personalized ads. You can update your choice anytime inside the app under <strong>Settings → Privacy Choices</strong>.
+      </li>
+      <li>
+        <strong>Google Play Billing:</strong> Optional subscriptions and one-time Pro purchases are processed exclusively by Google Play. PawRoutine never collects or stores your credit card or payment credentials. See <a href="https://payments.google.com/payments/apis-secure/u/0/get_legal_document?ldo=0&amp;ldt=privacynotice" target="_blank" rel="noopener noreferrer">Google Payments Privacy Notice</a>.
+      </li>
+    </ul>
+
+    <h2>4. Data Sharing &amp; Transfers</h2>
+    <p>We do not sell, rent, or trade your personal information. Third-party SDKs listed above (Google AdMob, UMP, and Google Play) process technical data according to their own privacy policies and applicable data-protection frameworks.</p>
+
+    <h2>5. Data Retention &amp; Deletion</h2>
+    <p>Because your pet-care data is stored locally on your device, you have complete control over it at all times:</p>
+    <ul>
+      <li>Delete individual pets, logs, routines, appointments, or medical records directly inside the app.</li>
+      <li>Clear all app data via <strong>Android Settings → Apps → PawRoutine → Storage → Clear storage</strong>, or uninstall the app to permanently remove all local data.</li>
+      <li>If you created manual <code>.pawbackup</code> or PDF exports, delete them from the folder where you saved them.</li>
+    </ul>
+    <p>For data collected by Google AdMob, you can reset or delete your Android Advertising ID in <strong>Android Settings → Privacy → Ads</strong>, or adjust consent inside <strong>Settings → Privacy Choices</strong> in PawRoutine.</p>
+
+    <h2>6. Your Privacy Rights (GDPR, UK GDPR &amp; US State Laws)</h2>
+    <p>Depending on where you live, you may have rights to access, correct, delete, restrict, or opt out of personalized advertising or the processing of your personal data. Because we do not maintain user accounts or store your data on our servers, you can exercise these rights directly using the in-app controls, Android ad settings, and <strong>Settings → Privacy Choices</strong>, or by contacting us below.</p>
+
+    <h2>7. Children's Privacy</h2>
+    <p>PawRoutine is not directed at children under 13 (or the minimum age required in your country). We do not knowingly collect personal information from children. If you believe a child has provided personal data to us, please contact us so we can address it promptly.</p>
+
+    <h2>8. Informational Disclaimer</h2>
+    <p>PawRoutine is an informational pet-care notebook and reminder tool. It does not provide veterinary, medical, or emergency diagnosis or advice. Always consult a licensed veterinarian for pet health concerns.</p>
+
+    <h2>9. Changes to This Privacy Policy</h2>
+    <p>We may update this Privacy Policy from time to time to reflect app updates or legal requirements. Any changes will be posted on this page with an updated effective date.</p>
+
+    <h2>10. Contact Us</h2>
+    <p>If you have any questions about this Privacy Policy or PawRoutine, please contact:</p>
+    <p>
+      <strong>FunBucket</strong><br />
+      Email: <a href="mailto:[YOUR_SUPPORT_EMAIL]">[YOUR_SUPPORT_EMAIL]</a>
+    </p>
+
+    <footer>
+      &copy; 2026 FunBucket · PawRoutine: Pet Care Tracker (<code>com.funbucket.pawroutine</code>)
+    </footer>
+  </main>
+</body>
+</html>
